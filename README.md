@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Phạm Thị Hồng Ngọc
+- Mã học viên: 2A202603602
+- Lớp: K5 - Track 1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ túi ngân sách nhân sự ca tối (18 triệu đ/tháng) theo từng hội thoại tư vấn AI tự hoàn thành trên Zalo OA và fanpage (2.100 cuộc/tháng, không thu phí ca chuyển người).
+- Dòng 2 · Mỗi đơn vị có lãi không: Có, chi phí mỗi hội thoại hoàn thành đủ 4 lớp là 1.821 đ (giá sàn 5.462 đ), bán ở mức 5.800 đ cho biên lãi gộp 68,6% (dư 15,1 điểm phần trăm trên ngưỡng sống còn 54,9% containment).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Gặp khách qua kênh Partner-led nhúng trong phần mềm EduManager (tệp 1.200 trung tâm, biên sau chia 30% vẫn đạt 55,2%) và thuyết phục người duyệt mua bằng báo cáo eval 70% containment, cam kết Zero Data Retention cùng báo cáo tháng tiết kiệm 5,82 triệu đ/tháng.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,10 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp (K5 - Track 1)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Giá bán 5.800 đ/hội thoại thì một tháng trung tâm phải trả tổng cộng bao nhiêu để so với 18 triệu tiền thuê người? | Bổ sung tổng tiền tháng "(12,18 triệu đ/tháng)" ngay cạnh giá bán 5.800 đ và thêm dòng "tiết kiệm 5,82 triệu đ/tháng" ở mục báo cáo tháng |
+| Tại sao ngân sách CAC gấp 4,0 lần chi phí sales mà không tự đi bán lại chọn chia 30% cho EduManager? | Ghi rõ cụm "thoát vùng chết 468,5 USD/tháng, biên còn 55,2%" ngay dòng Kênh 90 ngày để giải thích lý do đi qua đối tác |
